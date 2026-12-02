@@ -1,0 +1,999 @@
+{
+  "common": {
+    "site": {
+      "language": "en",
+      "homeUrl": "#home",
+      "metadata": {
+        "title": "Theo Marin | Creative Portfolio",
+        "description": "UX & Product Designer Portfolio"
+      }
+    },
+    "globalUI": {
+      "loadingText": "Loading WedBliss Experience...",
+      "notFoundText": "Page Not Found"
+    },
+    "Brand": {
+      "title": "WedBliss",
+      "description": "Crafting Timeless Celebrations"
+    },
+    "Footer": {
+      "navigationLabel": "Footer navigation",
+      "logo": "/main logo/light-logo.png",
+      "logoAlt": "Theo Marin",
+      "description": "Designing meaningful digital experiences.",
+      "quickLinks": [
+        {
+          "id": "fl-home",
+          "label": "Home",
+          "url": "#home"
+        },
+        {
+          "id": "fl-about",
+          "label": "About",
+          "url": "#about"
+        },
+        {
+          "id": "fl-services",
+          "label": "Services",
+          "url": "#services"
+        },
+        {
+          "id": "fl-work",
+          "label": "Work",
+          "url": "#work"
+        },
+        {
+          "id": "fl-skills",
+          "label": "Skills",
+          "url": "#skills"
+        },
+        {
+          "id": "fl-education",
+          "label": "Education",
+          "url": "#education"
+        },
+        {
+          "id": "fl-testimonials",
+          "label": "Testimonials",
+          "url": "#testimonials"
+        },
+        {
+          "id": "fl-contact",
+          "label": "Contact",
+          "url": "#contact"
+        }
+      ],
+      "socialLinks": [
+        {
+          "id": 1,
+          "icon": "Linkedin",
+          "url": "https://www.linkedin.com"
+        },
+        {
+          "id": 2,
+          "icon": "Instagram",
+          "url": "https://www.instagram.com"
+        },
+        {
+          "id": 3,
+          "icon": "Github",
+          "url": "https://github.com"
+        },
+        {
+          "id": 4,
+          "icon": "Dribbble",
+          "url": "https://dribbble.com"
+        }
+      ],
+      "copyrightText": "© 2026 Theo Marin. All rights reserved.",
+      "backToTop": "Back to top"
+    }
+  },
+  "categories": {
+    "WedBliss": {
+      "sections": {
+        "Header": {
+          "variants": {
+            "WedBlissHeader2": {
+              "navigationLabel": "Main navigation",
+              "mobileNavigationLabel": "Mobile navigation",
+              "openMenuLabel": "Open menu",
+              "closeMenuLabel": "Close menu",
+              "logo": "/main logo/logo.png",
+              "logoAlt": "Theo Marin",
+              "navLinks": [
+                {
+                  "id": "nl-home",
+                  "label": "Home",
+                  "url": "#home"
+                },
+                {
+                  "id": "nl-about",
+                  "label": "About",
+                  "url": "#about"
+                },
+                {
+                  "id": "nl-services",
+                  "label": "Services",
+                  "url": "#services"
+                },
+                {
+                  "id": "nl-work",
+                  "label": "Work",
+                  "url": "#work"
+                },
+                {
+                  "id": "nl-skills",
+                  "label": "Skills",
+                  "url": "#skills"
+                },
+                {
+                  "id": "nl-education",
+                  "label": "Education",
+                  "url": "#education"
+                },
+                {
+                  "id": "nl-testimonials",
+                  "label": "Testimonials",
+                  "url": "#testimonials"
+                },
+                {
+                  "id": "nl-contact",
+                  "label": "Contact",
+                  "url": "#contact"
+                }
+              ],
+              "contactButton": {
+                "text": "Let's Talk",
+                "url": "#contact"
+              }
+            }
+          }
+        },
+        "Hero": {
+          "variants": {
+            "WedBlissHero2": {
+              "supportingText": "I help startups and brands turn complex problems into simple, engaging digital products.",
+              "imageAlt": "Portfolio designer portrait",
+              "resumeLabel": "Download Resume",
+              "availabilityLines": ["Available for", "new projects"],
+              "resumeUrl": "",
+              "subtitle": "Hi, I'm",
+              "title1": "Theo",
+              "title2": "Marin",
+              "description": "UX & Product Designer crafting intuitive digital experiences people love.",
+              "image1": "/other/hero-theo-sage.webp",
+              "button": {
+                "text": "View My Work",
+                "url": "#work"
+              },
+              "settings": {
+                "autoplay": false,
+                "interval": 6500,
+                "speed": 1400
+              },
+              "slides": [
+                {
+                  "id": 1,
+                  "image": "/other/hero-theo-sage.webp",
+                  "alt": "Professional portfolio portrait",
+                  "position": "center"
+                }
+              ]
+            }
+          }
+        },
+        "Destinations": {
+          "variants": {
+            "WedBlissDestinations2": {
+              "title1": "Popular",
+              "title2": "Destinations",
+              "description": "Explore the most loved places around the world.",
+              "button": {
+                "text": "View All Destinations",
+                "url": "#contact"
+              },
+              "features": [
+                {
+                  "id": 1,
+                  "icon": "Plane",
+                  "title": "Best Prices",
+                  "description": "Guaranteed"
+                },
+                {
+                  "id": 2,
+                  "icon": "ShieldCheck",
+                  "title": "Safe & Secure",
+                  "description": "Booking"
+                },
+                {
+                  "id": 3,
+                  "icon": "Headset",
+                  "title": "24/7 Support",
+                  "description": "Always Here"
+                },
+                {
+                  "id": 4,
+                  "icon": "Star",
+                  "title": "Trusted by",
+                  "description": "Our Travelers"
+                }
+              ],
+              "destinations": [
+                {
+                  "id": 1,
+                  "title": "Paris",
+                  "country": "France",
+                  "image": "/destinations/paris.webp",
+                  "alt": "Eiffel Tower in Paris at sunset"
+                },
+                {
+                  "id": 2,
+                  "title": "Santorini",
+                  "country": "Greece",
+                  "image": "/destinations/santorini.webp",
+                  "alt": "Beautiful blue domes of Santorini"
+                },
+                {
+                  "id": 3,
+                  "title": "Dubai",
+                  "country": "UAE",
+                  "image": "/destinations/dubai.webp",
+                  "alt": "Dubai skyline and Burj Khalifa"
+                },
+                {
+                  "id": 4,
+                  "title": "Bali",
+                  "country": "Indonesia",
+                  "image": "/destinations/bali.webp",
+                  "alt": "Beautiful tropical landscape in Bali"
+                },
+                {
+                  "id": 5,
+                  "title": "Interlaken",
+                  "country": "Switzerland",
+                  "image": "/destinations/switzerland.webp",
+                  "alt": "Scenic Swiss Alps and lakes"
+                },
+                {
+                  "id": 6,
+                  "title": "Maldives",
+                  "country": "Maldives",
+                  "image": "/destinations/maldives.webp",
+                  "alt": "Luxury tropical island in Maldives"
+                }
+              ]
+            }
+          },
+          "AboutUs": {
+            "variants": {
+              "WedBlissAboutUs2": {
+                "subtitle": "OUR HERITAGE & PASSION",
+                "title1": "Elegance In Every",
+                "title2": "Celebration",
+                "description1": "At WedBliss, we believe your special day should be as effortless as it is extraordinary. Every floral arrangement, lighting hue, and culinary detail is thoughtfully composed.",
+                "description2": "With over a decade of luxury event management across premier venues worldwide, our dedicated concierge team handles every chapter of your journey so you can simply cherish every precious moment.",
+                "stats": [
+                  {
+                    "id": "s1",
+                    "number": "650",
+                    "suffix": "+",
+                    "text": "Couples Celebrated",
+                    "icon": "FaUsers"
+                  },
+                  {
+                    "id": "s2",
+                    "number": "12",
+                    "suffix": "Years",
+                    "text": "Luxury Experience",
+                    "icon": "FaRegCalendarAlt"
+                  },
+                  {
+                    "id": "s3",
+                    "number": "99",
+                    "suffix": "%",
+                    "text": "Client Satisfaction",
+                    "icon": "FaRegCheckCircle"
+                  }
+                ],
+                "imageMain": "/other/about_big.webp",
+                "imageSmall": "/other/about_small.webp"
+              }
+            }
+          },
+          "Services": {
+            "variants": {
+              "WedBlissServices2": {
+                "subtitle": "SIGNATURE OFFERINGS",
+                "title1": "Exquisite Event",
+                "title2": "Curation",
+                "description": "Each celebration is unique. Explore our specialized wedding and event services designed to create memories that linger for a lifetime.",
+                "services": [
+                  {
+                    "id": "s1",
+                    "title": "Grand Weddings",
+                    "description": "Comprehensive destination and royal wedding design, venue scouting, couture decor, and day-of orchestration.",
+                    "image": "/other/service_wedding.webp",
+                    "icon": "FaRing",
+                    "url": "#services"
+                  },
+                  {
+                    "id": "s2",
+                    "title": "Private Soirees",
+                    "description": "Intimate anniversaries, milestone birthdays, and engagement dinners curated with bespoke charm and fine culinary flair.",
+                    "image": "/other/service_private.webp",
+                    "icon": "FaGlassCheers",
+                    "url": "#services"
+                  },
+                  {
+                    "id": "s3",
+                    "title": "Corporate Galas",
+                    "description": "High-profile award nights, luxury product unveils, and executive summits executed with impeccable precision.",
+                    "image": "/other/service_corporate.webp",
+                    "icon": "FaUsers",
+                    "url": "#services"
+                  }
+                ]
+              }
+            }
+          },
+          "WhatWeDo": {
+            "variants": {
+              "WedBlissWhatWeDo2": {
+                "subtitle": "THE WEDBLISS STANDARD",
+                "title1": "Flawless Execution,",
+                "title2": "Artful",
+                "title3": "Detailing",
+                "description": "We partner with elite international suppliers, award-winning florists, and Michelin-inspired chefs to ensure every dimension of your event dazzles.",
+                "image": "/other/what_we_do.webp",
+                "features": [
+                  {
+                    "id": "p1",
+                    "icon": "FaBirthdayCake",
+                    "title": "Haute Cuisine & Decor",
+                    "description": "Sensory dining experiences paired with enchanting floral canopies and handcrafted table scapes."
+                  },
+                  {
+                    "id": "p2",
+                    "icon": "FaMapMarkedAlt",
+                    "title": "Charming Venues",
+                    "description": "Exclusive access to private villas, heritage castles, and sun-kissed coastlines."
+                  }
+                ]
+              }
+            }
+          },
+          "Gallery": {
+            "variants": {
+              "WedBlissGallery2": {
+                "subtitle": "PORTFOLIO OF WONDER",
+                "title1": "Unforgettable",
+                "title2": "Memories",
+                "description": "A glimpse into the magical celebrations, heartfelt laughter, and timeless romances we have had the honor to orchestrate.",
+                "images": [
+                  {
+                    "id": "gal1",
+                    "image": "/other/gallery_1.webp",
+                    "alt": "Luxury Wedding Mandap & Floral Arch"
+                  },
+                  {
+                    "id": "gal2",
+                    "image": "/other/gallery_2.webp",
+                    "alt": "Intimate Candlelit Dining Experience"
+                  },
+                  {
+                    "id": "gal3",
+                    "image": "/other/gallery_3.webp",
+                    "alt": "Bespoke Dessert & Champagne Table"
+                  },
+                  {
+                    "id": "gal4",
+                    "image": "/other/gallery_4.webp",
+                    "alt": "Grand Ballroom Ambient Production"
+                  },
+                  {
+                    "id": "gal5",
+                    "image": "/other/gallery_5.webp",
+                    "alt": "Whimsical Celebration Styling"
+                  },
+                  {
+                    "id": "gal6",
+                    "image": "/other/gallery_6.webp",
+                    "alt": "Romantic Fairy-lit Garden Soiree"
+                  }
+                ]
+              }
+            }
+          },
+          "Testimonials": {
+            "variants": {
+              "WedBlissTestimonials2": {
+                "subtitle": "HEARTFELT WORDS",
+                "title1": "What Our Couples",
+                "title2": "Say About Us",
+                "description": "The greatest reward of our journey is the radiant smile of our brides, grooms, and esteemed hosts.",
+                "testimonials": [
+                  {
+                    "id": "t1",
+                    "name": "Sophia & Alexander",
+                    "location": "Destination Wedding, Lake Como",
+                    "quote": "WedBliss transformed our dream into an absolute fairy tale. From the rehearsal dinner to the midnight fireworks, not a single detail went unnoticed. Truly world-class!",
+                    "rating": 5,
+                    "avatar": "/other/about_small.webp"
+                  },
+                  {
+                    "id": "t2",
+                    "name": "Marcus & Elena",
+                    "location": "Garden Gala, New York",
+                    "quote": "Their poise, creativity, and calm reassurance throughout the planning months took all the stress off our shoulders. Our guests are still raving about the evening!",
+                    "rating": 5,
+                    "avatar": "/other/about_big.webp"
+                  },
+                  {
+                    "id": "t3",
+                    "name": "Dev & Alisha",
+                    "location": "Palace Wedding, Udaipur",
+                    "quote": "The floral installations and lighting were simply breathtaking. If you want a luxury celebration that feels deeply personal, WedBliss is incomparable.",
+                    "rating": 5,
+                    "avatar": "/other/about_small.webp"
+                  },
+                  {
+                    "id": "t4",
+                    "name": "Julian & Camille",
+                    "location": "Chateau Wedding, Provence",
+                    "quote": "Every single detail was executed with absolute perfection. Our guests from across the world were enchanted by the seamless coordination and warmth.",
+                    "rating": 5,
+                    "avatar": "/other/about_big.webp"
+                  },
+                  {
+                    "id": "t5",
+                    "name": "Rohan & Meera",
+                    "location": "Beachfront Vows, Goa",
+                    "quote": "From sunset pheras to the energetic after-party, WedBliss brought vibrant energy, flawless timing, and magnificent design to life.",
+                    "rating": 5,
+                    "avatar": "/other/about_small.webp"
+                  },
+                  {
+                    "id": "t6",
+                    "name": "Oliver & Charlotte",
+                    "location": "Historic Estate, Cotswolds",
+                    "quote": "Working with WedBliss was effortless. They listened to our wildest ideas and turned them into an unforgettable weekend of celebration.",
+                    "rating": 5,
+                    "avatar": "/other/about_big.webp"
+                  }
+                ]
+              }
+            }
+          },
+          "Faq": {
+            "variants": {
+              "WedBlissFaq2": {
+                "subtitle": "CURIOUS MINDS",
+                "title1": "Frequently Asked",
+                "title2": "Questions",
+                "description": "Everything you need to know about starting your bespoke wedding or event journey with WedBliss.",
+                "image": "/other/faq.webp",
+                "faqs": [
+                  {
+                    "id": "faq1",
+                    "question": "What is the typical planning timeline for a luxury wedding?",
+                    "answer": "While we frequently plan grand celebrations 9 to 14 months in advance, our nimble concierge team can also design extraordinary weddings with shorter lead times depending on venue availability."
+                  },
+                  {
+                    "id": "faq2",
+                    "question": "Do you coordinate international destination celebrations?",
+                    "answer": "Yes, destination weddings are our signature specialty. We handle guest logistics, customs liaison, local vendor curation, and on-site event directors worldwide."
+                  },
+                  {
+                    "id": "faq3",
+                    "question": "How do you tailor the event to our personal taste and budget?",
+                    "answer": "We begin with an in-depth design consultation to create custom mood boards, bespoke menus, and transparent investment allocations tailored precisely to your priorities."
+                  },
+                  {
+                    "id": "faq4",
+                    "question": "Will our lead planner be on-site throughout the wedding day?",
+                    "answer": "Always. Your dedicated lead coordinator and an experienced on-site production team oversee every moment from dawn until the final guest departure."
+                  }
+                ]
+              }
+            }
+          },
+          "Contact": {
+            "variants": {
+              "WedBlissContact2": {
+                "subtitle": "REACH OUR CONCIERGE",
+                "title1": "Let's Begin Your",
+                "title2": "Celebration",
+                "description": "Tell us about your upcoming date, dream setting, and vision. We look forward to creating magic together.",
+                "contactInfo": {
+                  "phoneTitle": "Direct Line",
+                  "phone": "+1 000000000",
+                  "emailTitle": "Private Concierge",
+                  "email": "info@xyz.com",
+                  "addressTitle": "Headquarters",
+                  "address": "123 Main St,\nNew York, NY, USA"
+                },
+                "form": {
+                  "title": "Request A Consultation",
+                  "description": "Fill out your details below and a dedicated wedding designer will contact you within 24 hours.",
+                  "buttonText": "Schedule My Consultation"
+                },
+                "image": "/other/contact.webp",
+                "mapUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d193595.15830869428!2d-74.119763973046!3d40.69766374874431!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c24fa5d33f083b%3A0xc80b8f06e177fe62!2sNew%20York%2C%20NY%2C%20USA!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+              }
+            }
+          }
+        },
+        "AboutUs": {
+          "variants": {
+            "WedBlissAboutUs2": {
+              "subtitle": "ABOUT ME",
+              "title1": "Design with empathy.",
+              "title2": "Build with purpose.",
+              "description": [
+                "I'm a UX and product designer with 7+ years of experience designing digital products that are intuitive, accessible, and built for impact.",
+                "I combine user research, strategic thinking, and clean design to create experiences that connect and convert."
+              ],
+              "image": "/other/about-theo-studio.webp",
+              "detailImage": "/other/about-wireframes.webp",
+              "detailImageAlt": "Hand-drawn mobile wireframes on an oak desk",
+              "imageAlt": "Theo Marin working in his creative studio",
+              "button": {
+                "text": "More About Me",
+                "url": "#education"
+              },
+              "stats": [
+                {
+                  "id": 1,
+                  "icon": "UserRound",
+                  "value": 7,
+                  "suffix": "+",
+                  "label": "Years Experience"
+                },
+                {
+                  "id": 2,
+                  "icon": "Layers",
+                  "value": 50,
+                  "suffix": "+",
+                  "label": "Projects Completed"
+                },
+                {
+                  "id": 3,
+                  "icon": "UsersRound",
+                  "value": 30,
+                  "suffix": "+",
+                  "label": "Happy Clients"
+                },
+                {
+                  "id": 4,
+                  "icon": "Award",
+                  "value": 15,
+                  "suffix": "+",
+                  "label": "Awards & Mentions"
+                }
+              ]
+            }
+          }
+        },
+        "Services": {
+          "variants": {
+            "WedBlissServices2": {
+              "carouselLabel": "Services carousel",
+              "previousLabel": "Previous service",
+              "nextLabel": "Next service",
+              "serviceLinkLabel": "Explore",
+              "subtitle": "WHAT I DO",
+              "title1": "Creative solutions.",
+              "title2": "Meaningful experiences.",
+              "description": "Helping brands and businesses create meaningful digital experiences through thoughtful design and strategy.",
+              "services": [
+                {
+                  "id": 1,
+                  "icon": "PenTool",
+                  "title": "UI/UX Design",
+                  "description": "Intuitive, user-focused interfaces that balance functionality with beautiful design.",
+                  "url": "#contact"
+                },
+                {
+                  "id": 2,
+                  "icon": "Layers",
+                  "title": "Product Design",
+                  "description": "Transforming complex ideas into simple, impactful digital products.",
+                  "url": "#contact"
+                },
+                {
+                  "id": 3,
+                  "icon": "Monitor",
+                  "title": "Web Design",
+                  "description": "Modern, responsive websites that engage audiences and deliver results.",
+                  "url": "#contact"
+                },
+                {
+                  "id": 4,
+                  "icon": "Fingerprint",
+                  "title": "Brand Identity",
+                  "description": "Distinctive visual identities that communicate your brand's personality.",
+                  "url": "#contact"
+                },
+                {
+                  "id": 5,
+                  "icon": "Search",
+                  "title": "UX Research",
+                  "description": "Understanding user needs through research, insights, and thoughtful strategy.",
+                  "url": "#contact"
+                },
+                {
+                  "id": 6,
+                  "icon": "Component",
+                  "title": "Design Systems",
+                  "description": "Scalable and consistent design systems built for growing digital products.",
+                  "url": "#contact"
+                }
+              ],
+              "button": {
+                "text": "Explore My Work",
+                "url": "#work"
+              }
+            }
+          }
+        },
+        "Work": {
+          "variants": {
+            "WedBlissWork2": {
+              "projectLinkLabel": "Explore",
+              "subtitle": "SELECTED WORK",
+              "title1": "Ideas brought",
+              "title2": "to life.",
+              "description": "Explore a selection of projects that combine creativity, strategy, and meaningful experiences.",
+              "allLabel": "All Projects",
+              "projects": [
+                {
+                  "id": 1,
+                  "title": "Finova Dashboard",
+                  "category": "Product Design",
+                  "description": "A modern financial management experience.",
+                  "image": "/other/work-finova-dashboard.webp",
+                  "imageAlt": "Finova dashboard showing balance, recent transactions, and spending charts",
+                  "url": "#contact"
+                },
+                {
+                  "id": 2,
+                  "title": "Studio North",
+                  "category": "Web Design",
+                  "description": "A minimal digital experience for a creative studio.",
+                  "image": "/other/work-studio-north.webp",
+                  "imageAlt": "Studio North homepage featuring a contemporary concrete and timber building",
+                  "url": "#contact"
+                },
+                {
+                  "id": 3,
+                  "title": "Bloom Mobile App",
+                  "category": "UI/UX Design",
+                  "description": "A thoughtful mobile experience for everyday wellness.",
+                  "image": "/other/work-bloom-app.webp",
+                  "imageAlt": "Bloom wellness app showing morning routine and mindful breathing screens",
+                  "url": "#contact"
+                },
+                {
+                  "id": 4,
+                  "title": "Forma Identity",
+                  "category": "Branding",
+                  "description": "A distinctive visual identity for a modern lifestyle brand.",
+                  "image": "/other/work-forma-identity.webp",
+                  "imageAlt": "Forma wordmark on olive packaging, stationery, and a cream hang tag",
+                  "url": "#contact"
+                }
+              ],
+              "button": {
+                "text": "Let's Work Together",
+                "url": "#contact"
+              }
+            }
+          }
+        },
+        "Skills": {
+          "variants": {
+            "WedBlissSkills2": {
+              "carouselLabel": "Skills carousel",
+              "subtitle": "MY TOOLKIT",
+              "title1": "Technologies",
+              "title2": "I Use",
+              "skills": [
+                {
+                  "id": 1,
+                  "name": "Figma",
+                  "image": "/skills/figma.svg"
+                },
+                {
+                  "id": 2,
+                  "name": "Sketch",
+                  "image": "/skills/sketch.svg"
+                },
+                {
+                  "id": 3,
+                  "name": "Adobe XD",
+                  "image": "/skills/adobe-xd.svg"
+                },
+                {
+                  "id": 4,
+                  "name": "Photoshop",
+                  "image": "/skills/photoshop.svg"
+                },
+                {
+                  "id": 5,
+                  "name": "Illustrator",
+                  "image": "/skills/illustrator.svg"
+                },
+                {
+                  "id": 6,
+                  "name": "Webflow",
+                  "image": "/skills/webflow.svg"
+                },
+                {
+                  "id": 7,
+                  "name": "Framer",
+                  "image": "/skills/framer.svg"
+                },
+                {
+                  "id": 8,
+                  "name": "Notion",
+                  "image": "/skills/notion.svg"
+                }
+              ]
+            }
+          }
+        },
+        "Education": {
+          "variants": {
+            "WedBlissEducation2": {
+              "subtitle": "MY EDUCATION",
+              "title1": "Learning today.",
+              "title2": "Creating tomorrow.",
+              "description": "My academic journey and professional learning experiences have shaped my approach to design, creativity, and innovation.",
+              "image": "/other/education-design-workspace.webp",
+              "imageAlt": "Open sketchbook with hand-drawn letterforms beside design books and color swatches",
+              "educations": [
+                {
+                  "id": 1,
+                  "icon": "GraduationCap",
+                  "title": "Master of Design",
+                  "institution": "University of Arts London",
+                  "duration": "2018 - 2020",
+                  "description": "Specialized in interaction design, digital experiences, and creative problem-solving."
+                },
+                {
+                  "id": 2,
+                  "icon": "BookOpen",
+                  "title": "Bachelor of Fine Arts",
+                  "institution": "School of Visual Arts",
+                  "duration": "2014 - 2018",
+                  "description": "Developed a strong foundation in visual communication, typography, and design principles."
+                },
+                {
+                  "id": 3,
+                  "icon": "Award",
+                  "title": "Professional UX Design",
+                  "institution": "Google Career Certificates",
+                  "duration": "2021",
+                  "description": "Advanced training in user research, wireframing, prototyping, and usability testing."
+                },
+                {
+                  "id": 4,
+                  "icon": "BookOpen",
+                  "title": "Bachelor of Fine Arts",
+                  "institution": "School of Visual Arts",
+                  "duration": "2014 - 2018",
+                  "description": "Developed a strong foundation in visual communication, typography, and design principles."
+                },
+                {
+                  "id": 5,
+                  "icon": "Award",
+                  "title": "Professional UX Design",
+                  "institution": "Google Career Certificates",
+                  "duration": "2021",
+                  "description": "Advanced training in user research, wireframing, prototyping, and usability testing."
+                }
+              ]
+            }
+          }
+        },
+        "Testimonials": {
+          "variants": {
+            "WedBlissTestimonials2": {
+              "reviewsLabel": "Reviews",
+              "autoplayDelay": 5000,
+              "pauseLabel": "Pause autoplay",
+              "playLabel": "Resume autoplay",
+              "previousLabel": "Previous testimonial",
+              "nextLabel": "Next testimonial",
+              "reviewLinkLabel": "View review by",
+              "subtitle": "CLIENT TESTIMONIALS",
+              "title1": "What clients",
+              "title2": "say about me.",
+              "description": "Meaningful experiences and lasting relationships.",
+              "testimonials": [
+                {
+                  "id": 1,
+                  "name": "James Carter",
+                  "designation": "Creative Director",
+                  "image": "/other/client-1.webp",
+                  "description": "An exceptional creative partner who understands how to transform ideas into beautiful and functional digital experiences."
+                },
+                {
+                  "id": 2,
+                  "name": "Daniel Brooks",
+                  "designation": "Product Manager",
+                  "image": "/other/client-2.webp",
+                  "description": "The entire design process was seamless, thoughtful, and collaborative. The final result exceeded our expectations."
+                },
+                {
+                  "id": 3,
+                  "name": "Michael Wilson",
+                  "designation": "Founder & CEO",
+                  "image": "/other/client-3.webp",
+                  "description": "Outstanding attention to detail and a strong understanding of user experience. Every design decision had a meaningful purpose."
+                },
+                {
+                  "id": 4,
+                  "name": "Alex Morgan",
+                  "designation": "Brand Strategist",
+                  "image": "/other/client-4.webp",
+                  "description": "A wonderful experience from start to finish. Creative thinking and professional execution made our project truly stand out."
+                },
+                {
+                  "id": 5,
+                  "name": "Gregg Hank",
+                  "designation": "Design Lead",
+                  "image": "/other/client-5.webp",
+                  "description": "We used to spend hours creating redlines. The improved design process keeps everyone aligned as our products evolve."
+                }
+              ]
+            }
+          }
+        },
+        "Contact": {
+          "variants": {
+            "WedBlissContact2": {
+              "formImage": "/other/contact-plant.webp",
+              "formEndpoint": "/api/contact",
+              "subtitle": "GET IN TOUCH",
+              "title1": "Have something",
+              "title2": "in mind?",
+              "description": "Let's connect and turn your ideas into something meaningful.",
+              "infoTitle": "Let's work together.",
+              "infoDescription": "Have a project, a question, or just want to say hello? I'd love to hear from you.",
+              "contactInfo": [
+                {
+                  "id": 1,
+                  "icon": "Mail",
+                  "label": "Email Address",
+                  "value": "hello@example.com",
+                  "url": "mailto:hello@example.com"
+                },
+                {
+                  "id": 2,
+                  "icon": "Phone",
+                  "label": "Phone Number",
+                  "value": "+1 000 000 0000",
+                  "url": "tel:+10000000000"
+                },
+                {
+                  "id": 3,
+                  "icon": "MapPin",
+                  "label": "Location",
+                  "value": "London, United Kingdom",
+                  "url": ""
+                }
+              ],
+              "socialTitle": "Connect with me",
+              "socialLinks": [
+                {
+                  "id": 1,
+                  "icon": "Linkedin",
+                  "url": "https://www.linkedin.com"
+                },
+                {
+                  "id": 2,
+                  "icon": "Instagram",
+                  "url": "https://www.instagram.com"
+                },
+                {
+                  "id": 3,
+                  "icon": "Github",
+                  "url": "https://github.com"
+                },
+                {
+                  "id": 4,
+                  "icon": "Dribbble",
+                  "url": "https://dribbble.com"
+                }
+              ],
+              "form": {
+                "title": "Send a message",
+                "description": "Fill out the form and I'll get back to you soon.",
+                "fields": [
+                  {
+                    "id": "fullName",
+                    "label": "Full Name",
+                    "placeholder": "Enter your name",
+                    "type": "text",
+                    "required": true
+                  },
+                  {
+                    "id": "email",
+                    "label": "Email Address",
+                    "placeholder": "Enter your email",
+                    "type": "email",
+                    "required": true
+                  },
+                  {
+                    "id": "contact",
+                    "label": "Phone Number",
+                    "placeholder": "Enter your phone number",
+                    "type": "tel",
+                    "required": true
+                  },
+                  {
+                    "id": "message",
+                    "label": "Your Message",
+                    "placeholder": "Tell me about your project...",
+                    "type": "textarea",
+                    "required": true
+                  }
+                ],
+                "buttonText": "Send Message",
+                "loadingText": "Sending...",
+                "successMessage": "Thank you! Your message has been sent.",
+                "errorMessage": "Unable to send your message. Please try again."
+              }
+            }
+          }
+        }
+      },
+      "templateComponents": {
+        "shared": {
+          "Header": "WedBlissHeader2",
+          "Footer": "WedBlissFooter2"
+        },
+        "pages": {
+          "home": {
+            "components": [
+              {
+                "key": "HeroSection",
+                "component": "WedBlissHero2"
+              },
+              {
+                "key": "AboutUs",
+                "component": "WedBlissAboutUs2"
+              },
+              {
+                "key": "Services",
+                "component": "WedBlissServices2"
+              },
+              {
+                "key": "Work",
+                "component": "WedBlissWork2"
+              },
+              {
+                "key": "Skills",
+                "component": "WedBlissSkills2"
+              },
+              {
+                "key": "Education",
+                "component": "WedBlissEducation2"
+              },
+              {
+                "key": "Testimonials",
+                "component": "WedBlissTestimonials2"
+              },
+              {
+                "key": "Contact",
+                "component": "WedBlissContact2"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}
