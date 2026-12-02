@@ -21,7 +21,6 @@ export const SkillsData = templateData.Skills.variants.WedBlissSkills2;
 export const EducationData = templateData.Education.variants.WedBlissEducation2;
 export const TestimonialData = templateData.Testimonials.variants.WedBlissTestimonials2;
 export const ContactData = templateData.Contact.variants.WedBlissContact2;
-export const FaqData = templateData.Destinations.Faq.variants.WedBlissFaq2;
 
 export type headerDataType = typeof HeaderData;
 export type heroDataType = typeof HeroData;
