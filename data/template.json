@@ -435,22 +435,6 @@
                   "institution": "Google Career Certificates",
                   "duration": "2021",
                   "description": "Advanced training in user research, wireframing, prototyping, and usability testing."
-                },
-                {
-                  "id": 4,
-                  "icon": "BookOpen",
-                  "title": "Bachelor of Fine Arts",
-                  "institution": "School of Visual Arts",
-                  "duration": "2014 - 2018",
-                  "description": "Developed a strong foundation in visual communication, typography, and design principles."
-                },
-                {
-                  "id": 5,
-                  "icon": "Award",
-                  "title": "Professional UX Design",
-                  "institution": "Google Career Certificates",
-                  "duration": "2021",
-                  "description": "Advanced training in user research, wireframing, prototyping, and usability testing."
                 }
               ]
             }

@@ -137,17 +137,6 @@ export default function ServicesSection() {
       aria-labelledby="services-title"
       className="relative isolate overflow-hidden bg-cream"
     >
-      {/* Background Decoration */}
-      {/* <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -left-32 -bottom-32 -z-10 size-80 rounded-full bg-peach/50"
-      /> */}
-
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute right-10 top-10 size-10 rounded-full bg-secondary/70"
-      />
-
       <Container>
 
         {/* Section Heading */}
