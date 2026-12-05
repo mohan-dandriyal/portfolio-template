@@ -27,6 +27,7 @@ export default function Footer() {
     navigationLabel,
     socialLinks,
     copyrightText,
+    copyrightCredit,
     backToTop,
   } = FooterData;
 
@@ -158,17 +159,23 @@ export default function Footer() {
         <div className="flex flex-col items-center justify-between gap-4 border-t border-white/15 py-5 sm:flex-row">
 
           <p className="footer-item text-center text-xs leading-6 text-white/60 sm:text-left sm:text-sm">
-            {copyrightText}
+            {copyrightText}{" "}
+            <a
+              href={copyrightCredit.url}
+              className="rounded-sm underline underline-offset-2 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-secondary"
+            >
+              {copyrightCredit.label}
+            </a>.
           </p>
 
           <button
             type="button"
             onClick={scrollToTop}
-            className="footer-item group flex items-center gap-3 rounded-full text-sm text-white/80 transition-colors hover:text-secondary focus-visible:text-secondary focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-secondary"
+            className="footer-item group cursor-pointer flex items-center gap-3 rounded-full text-sm text-white/80 transition-colors hover:text-white focus-visible:text-secondary focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-secondary"
           >
             {backToTop}
 
-            <span className="grid size-9 place-items-center rounded-full border border-white/25 transition-colors duration-300 group-hover:border-secondary group-hover:bg-secondary group-hover:text-dark group-focus-visible:border-secondary group-focus-visible:bg-secondary group-focus-visible:text-dark">
+            <span className="grid size-9 place-items-center rounded-full border border-white/25 transition-colors duration-300 group-hover:border-white group-hover:bg-white group-hover:text-dark group-focus-visible:border-secondary group-focus-visible:bg-secondary group-focus-visible:text-dark">
               <ArrowUp
                 size={17}
                 className="motion-safe:transition-transform motion-safe:duration-300 motion-safe:group-hover:-translate-y-0.5"

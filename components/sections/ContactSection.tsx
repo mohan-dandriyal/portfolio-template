@@ -247,7 +247,7 @@ export default function ContactSection() {
 
         {/* ================= SIDEBAR ================= */}
 
-        <aside className="contact-sidebar relative isolate flex flex-col items-center justify-center gap-5 overflow-hidden rounded-xl bg-primary px-4 py-6 text-white lg:justify-start lg:py-12">
+        <aside className="contact-sidebar relative isolate z-10 flex min-w-0 flex-col items-center justify-center gap-5 overflow-hidden rounded-xl bg-primary px-4 py-6 text-white lg:z-auto lg:justify-start lg:py-12">
 
           {/* Dotted Pattern */}
           <div
@@ -273,7 +273,7 @@ export default function ContactSection() {
           {/* Social Media Links */}
           <nav
             aria-label={socialTitle}
-            className="relative z-10 flex flex-wrap justify-center gap-3 lg:flex-col lg:gap-4"
+            className="relative z-10 flex max-w-full flex-wrap justify-center gap-3 lg:flex-col lg:gap-4"
           >
             {socialLinks.map((social) => {
               const brand = socialIcons[social.icon];
@@ -286,7 +286,7 @@ export default function ContactSection() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={brand?.label ?? social.icon}
-                  className="contact-social grid size-11 place-items-center rounded-full border border-white/40 text-white transition-colors duration-300 hover:border-secondary hover:bg-secondary hover:text-dark"
+                  className="contact-social grid size-11 shrink-0 place-items-center rounded-full border border-white/40 text-white transition-colors duration-300 hover:border-secondary hover:bg-secondary hover:text-dark"
                 >
                   <Icon size={20} aria-hidden="true" />
                 </a>

@@ -85,7 +85,11 @@
           "url": "https://dribbble.com"
         }
       ],
-      "copyrightText": "© 2026 Theo Marin. All rights reserved. Powered By Lestow.",
+      "copyrightText": "© 2026 Theo Marin. All rights reserved. Powered By",
+      "copyrightCredit": {
+        "label": "Lestow",
+        "url": "https://lestow.com/"
+      },
       "backToTop": "Back to top"
     }
   },

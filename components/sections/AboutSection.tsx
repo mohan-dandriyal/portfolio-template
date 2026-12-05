@@ -66,7 +66,6 @@ export default function AboutSection() {
 
           // Image reveal
           timeline.from(".about-image", {
-            clipPath: "inset(0 4% 0 0 round 32px)",
             immediateRender: false,
             opacity: 0.8,
             duration: 1.2,
@@ -126,23 +125,6 @@ export default function AboutSection() {
               );
             });
 
-          // Image parallax
-          gsap.fromTo(
-            ".about-portrait",
-            {
-              yPercent: -5,
-            },
-            {
-              yPercent: 5,
-              ease: "none",
-              scrollTrigger: {
-                trigger: sectionRef.current,
-                start: "top bottom",
-                end: "bottom top",
-                scrub: 1.5,
-              },
-            }
-          );
         }
       );
 
@@ -163,25 +145,23 @@ export default function AboutSection() {
         <div className="grid items-center gap-[var(--section-gap)] md:grid-cols-2 lg:grid-cols-[1.4fr_1fr_0.55fr] lg:gap-8 xl:gap-12">
 
           {/* Left Image */}
-          <div className="about-image group relative h-[380px] overflow-hidden rounded-[32px] bg-peach sm:h-[440px] lg:h-[460px] xl:h-[500px]">
+          <div className="about-image relative h-[380px] overflow-hidden rounded-[32px] bg-peach sm:h-[440px] lg:h-[460px] xl:h-[500px]">
 
-            <div className="about-portrait absolute -inset-y-[8%] inset-x-0">
-              <Image
-                src={image}
-                alt={imageAlt}
-                fill
-                sizes="(min-width: 1366px) 565px, (min-width: 1024px) 48vw, (min-width: 768px) 50vw, 100vw"
-                className="object-cover object-top transition-transform duration-700 group-hover:scale-105"
-              />
-            </div>
+            <Image
+              src={image}
+              alt={imageAlt}
+              fill
+              sizes="(min-width: 1366px) 565px, (min-width: 1024px) 48vw, (min-width: 768px) 50vw, 100vw"
+              className="object-center"
+            />
 
-            <div className="absolute bottom-4 right-4 size-24 overflow-hidden rounded-2xl border-4 border-cream shadow-lg sm:size-28">
+            <div className="absolute bottom-4 right-4 size-24 overflow-hidden rounded-2xl border-4 border-cream bg-cream shadow-lg sm:size-28">
               <Image
                 src={detailImage}
                 alt={detailImageAlt}
                 fill
                 sizes="(min-width: 640px) 112px, 96px"
-                className="object-cover"
+                className="object-contain"
               />
             </div>
 
